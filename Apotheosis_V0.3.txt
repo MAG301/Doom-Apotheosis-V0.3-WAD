@@ -1,0 +1,79 @@
+===========================================================================
+Primary purpose         : Single + coop play
+===========================================================================
+Title                   : Apotheosis_V0.3
+Filename                : Apotheosis_V0.3.wad
+Release date            : 10 July of 2026
+Author                  : MAG
+Email Address           : [Redacted]
+Other Files By Author   : If you're interested in other projects I've worked
+                          on, don't hesitate to play my first WAD:
+                          https://www.moddb.com/games/doom-ii/downloads/retaliation4
+
+Description             : This mod features two intense maps designed specifically
+			  for a Pistol Start, with jumping, crouching, freelook, 
+			  and the automap all disabled. To balance the hardcore 
+			  challenge, all vanilla weapons fire at a faster rate, and 
+			  health and armor bonuses have been buffed. Featuring 
+			  custom textures, enemies, sounds, music, and an arsenal 
+			  of new weapons, survival depends entirely on your combat 
+			  skills and resource management from start to finish.
+
+Additional Credits to   : All custom sprites are from Realm667; I simply 
+			  tweaked some variables for game balance and adjusted 
+			  their appearance to match the mod's theme. The music was 
+			  not made by me. All credit goes to Sky9 Games, Locknar, 
+			  and Lothyde.
+                          
+===========================================================================
+* What is included *
+
+New levels              : 2
+Sounds                  : Yes
+Music                   : Yes
+Graphics                : Yes
+Dehacked/BEX Patch      : Yes
+Demos                   : No
+Other                   : No
+Other files required    : None
+
+
+* Play Information *
+
+Game                    : Doom 2
+Map #                   : MAP01-MAP2
+Single Player           : Player starts only
+Cooperative 2-4 Player  : Player starts only
+Deathmatch 2-4 Player   : No
+Other game styles       : None
+Difficulty Settings     : Yes
+
+
+* Construction *
+
+Base                    : New from scratch
+Build Time              : 2 months
+Editor(s) used          : Ultimate Doom Builder, Slade 3, DeHackEd and
+                          DoomWord
+May Not Run With        : Unknown
+Tested With             : UZDoom 4.14.3
+
+
+* Copyright / Permissions *
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License. To view a
+copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/
+
+You are free to copy and redistribute the material in any medium or format.
+If you do so, you must give appropriate credit, provide a link to the
+license, and indicate if changes were made. You may do so in any reasonable
+manner, but not in any way that suggests the licensor endorses you or your
+use. You may not use the material for commercial purposes. If you remix,
+transform, or build upon the material, you may not distribute the modified
+material.
+
+* Where to get the file that this text file describes *
+
+The Usual: ftp://archives.gamers.org/pub/idgames/ and mirrors
+Web sites: https://www.moddb.com/members/mag2/downloads
